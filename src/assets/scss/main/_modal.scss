@@ -191,5 +191,18 @@ body.light .custom-modal.dark .box_inner::-webkit-scrollbar-thumb {
         height: auto;
       }
     }
+
+  }
+}
+
+.custom-modal.dark.portfolio-project-modal {
+  border-radius: 22px;
+  background: transparent;
+
+  .box_inner.portfolio {
+    width: 750px;
+    max-width: calc(100vw - 32px);
+    max-height: 82vh;
+    border-radius: 22px;
   }
 }

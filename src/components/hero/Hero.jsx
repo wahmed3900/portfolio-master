@@ -7,7 +7,7 @@ const heroContent = {
   heroImage: "img/hero/dark.jpg",
   heroMobileImage: "img-mobile",
   heroTitleName: "Waqas Ahmed",
-  heroDesignations: ["Senior Back-end Developer", "AI Web Developer"],
+  heroDesignations: ["Senior Backend Developer", "AI Web Developer"],
   heroDescriptions: `Senior Full-Stack and AI Application Developer with 8+ years of experience building web applications with Python, JavaScript, and TypeScript. I specialize in backend APIs, FastAPI, Django, databases, and AI-powered automation, with experience delivering 5+ intelligent applications.`,
   heroBtn: "more about me",
 };

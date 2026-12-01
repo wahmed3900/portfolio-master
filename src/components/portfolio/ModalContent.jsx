@@ -89,10 +89,16 @@ const ModalContent = ({ project }) => {
                         )}
 
                         <div className="portfolio-gallery-frame">
+                            <div className="portfolio-gallery-toolbar" aria-hidden="true">
+                                <span className="portfolio-gallery-dots">
+                                    <span></span><span></span><span></span>
+                                </span>
+                                <span className="portfolio-gallery-label">Project preview</span>
+                            </div>
                             <img
                                 key={`${title}-${activeIndex}`}
                                 src={currentImage}
-                                alt={title || "Portfolio project"}
+                                alt={`Screenshot of ${title || "portfolio project"}`}
                                 className="portfolio-gallery-image"
                             />
                         </div>
