@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#202537"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#283a54"/>
+      <stop offset="1" stop-color="#1b263b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#eeb468" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#eeb468" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" rx="28" fill="url(#background)"/>
+  <circle cx="650" cy="115" r="220" fill="url(#glow)"/>
+  <text x="54" y="58" fill="#aeb6c8" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">FULL-STACK DEVELOPMENT</text>
+  <text x="54" y="104" fill="#f6f7fb" font-family="Arial,sans-serif" font-size="32" font-weight="700">Modern web experiences</text>
+  <text x="54" y="134" fill="#a4afc2" font-family="Arial,sans-serif" font-size="16">From legacy systems to modern applications</text>
+  <rect x="78" y="178" width="644" height="265" rx="18" fill="#101b2c" stroke="#77869e" stroke-opacity=".4"/>
+  <path d="M79 219h642" stroke="#77869e" stroke-opacity=".3"/>
+  <circle cx="102" cy="199" r="5" fill="#f5a67c"/>
+  <circle cx="120" cy="199" r="5" fill="#edc97d"/>
+  <circle cx="138" cy="199" r="5" fill="#7bcfae"/>
+  <rect x="98" y="239" width="125" height="183" rx="10" fill="#19273b"/>
+  <rect x="114" y="256" width="75" height="8" rx="4" fill="#e1ae6d"/>
+  <rect x="114" y="284" width="90" height="6" rx="3" fill="#62748c"/>
+  <rect x="114" y="305" width="70" height="6" rx="3" fill="#62748c"/>
+  <rect x="114" y="326" width="83" height="6" rx="3" fill="#62748c"/>
+  <rect x="114" y="347" width="60" height="6" rx="3" fill="#62748c"/>
+  <rect x="243" y="239" width="280" height="183" rx="12" fill="url(#panel)"/>
+  <text x="264" y="269" fill="#f3f5fa" font-family="Arial,sans-serif" font-size="16" font-weight="700">Web application</text>
+  <rect x="264" y="284" width="132" height="6" rx="3" fill="#798ba4"/>
+  <path d="M267 385l45-37 47 15 45-59 46 21 51-44" fill="none" stroke="#7eb8e9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M267 396h235" stroke="#a9b5c9" stroke-opacity=".2"/>
+  <rect x="543" y="239" width="156" height="83" rx="12" fill="#263951"/>
+  <circle cx="576" cy="280" r="19" fill="#e2b074" fill-opacity=".25"/>
+  <circle cx="576" cy="274" r="6" fill="#efc68f"/>
+  <path d="M565 289c3-8 19-8 22 0" fill="#efc68f"/>
+  <rect x="607" y="269" width="70" height="7" rx="3.5" fill="#a2b3c9"/>
+  <rect x="607" y="285" width="48" height="6" rx="3" fill="#687c98"/>
+  <rect x="543" y="339" width="156" height="83" rx="12" fill="#263951"/>
+  <rect x="562" y="358" width="105" height="7" rx="3.5" fill="#a2b3c9"/>
+  <rect x="562" y="377" width="77" height="6" rx="3" fill="#687c98"/>
+  <rect x="562" y="394" width="90" height="6" rx="3" fill="#687c98"/>
+  <text x="54" y="482" fill="#8996ab" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">VUE.JS  /  NUXT.JS  /  REACT</text>
+</svg>

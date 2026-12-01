@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#142d3c"/>
+      <stop offset="1" stop-color="#101a2a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#47c8bc" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#47c8bc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" rx="28" fill="url(#background)"/>
+  <circle cx="620" cy="150" r="230" fill="url(#glow)"/>
+  <text x="54" y="58" fill="#9db6c0" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">BACKEND ENGINEERING</text>
+  <text x="54" y="104" fill="#f1f8f8" font-family="Arial,sans-serif" font-size="32" font-weight="700">Building reliable services</text>
+  <text x="54" y="134" fill="#9eb4bf" font-family="Arial,sans-serif" font-size="16">Applications, APIs, and data working together</text>
+  <path d="M227 283h86m174 0h86" fill="none" stroke="#70d2c9" stroke-opacity=".7" stroke-width="3" stroke-dasharray="6 8"/>
+  <rect x="61" y="216" width="166" height="135" rx="18" fill="#1d3a49" stroke="#719eab" stroke-opacity=".35"/>
+  <rect x="80" y="235" width="41" height="41" rx="11" fill="#284e5b"/>
+  <rect x="91" y="246" width="19" height="16" rx="2" fill="none" stroke="#86dfd1" stroke-width="2"/>
+  <path d="M91 251h19" stroke="#86dfd1" stroke-width="2"/>
+  <text x="80" y="307" fill="#edf8f7" font-family="Arial,sans-serif" font-size="18" font-weight="700">Application</text>
+  <text x="80" y="329" fill="#a5bec5" font-family="Arial,sans-serif" font-size="13">React</text>
+  <rect x="313" y="193" width="174" height="181" rx="20" fill="#1f5260" stroke="#83d8cb" stroke-opacity=".55"/>
+  <rect x="365" y="222" width="70" height="58" rx="12" fill="#316d77"/>
+  <path d="M381 240l-8 10 8 10m38-20l8 10-8 10m-13-24l-11 28" fill="none" stroke="#b1f5e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="311" text-anchor="middle" fill="#f3fffc" font-family="Arial,sans-serif" font-size="19" font-weight="700">Backend</text>
+  <text x="400" y="334" text-anchor="middle" fill="#b3dcd8" font-family="Arial,sans-serif" font-size="13">Django services</text>
+  <rect x="573" y="216" width="166" height="135" rx="18" fill="#1d3a49" stroke="#719eab" stroke-opacity=".35"/>
+  <rect x="592" y="235" width="41" height="41" rx="11" fill="#284e5b"/>
+  <ellipse cx="612" cy="248" rx="10" ry="4" fill="none" stroke="#86dfd1" stroke-width="2"/>
+  <path d="M602 248v12c0 5 20 5 20 0v-12m-20 6c0 5 20 5 20 0" fill="none" stroke="#86dfd1" stroke-width="2"/>
+  <text x="592" y="307" fill="#edf8f7" font-family="Arial,sans-serif" font-size="18" font-weight="700">Database</text>
+  <text x="592" y="329" fill="#a5bec5" font-family="Arial,sans-serif" font-size="13">SQL &amp; NoSQL</text>
+  <rect x="173" y="404" width="454" height="43" rx="12" fill="#1a3443" stroke="#719eab" stroke-opacity=".25"/>
+  <circle cx="198" cy="425" r="5" fill="#79dcb7"/>
+  <text x="216" y="430" fill="#b7cbd0" font-family="Arial,sans-serif" font-size="14">E-commerce and SaaS applications</text>
+  <text x="54" y="482" fill="#8da7b2" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">REACT  /  DJANGO  /  MYSQL</text>
+</svg>

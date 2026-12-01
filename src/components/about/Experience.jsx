@@ -16,8 +16,9 @@ const experienceContent = [
       "Worked with stakeholders to translate operational requirements into technical workflows, document integrations, and deliver knowledge transfer.",
     ],
     tools: ["Python", "LLM APIs", "Backend APIs", "AI Automation"],
+    image: "img/projects/sac-ai-receptionist.png",
+    imageAlt: "Sac AI Receptionist website",
     link: "",
-    accent: "#7c4dff",
   },
   {
     year: "2021 - 2024",
@@ -33,8 +34,9 @@ const experienceContent = [
       "Pair-programmed and reviewed code with teammates, and worked with customer service to identify and resolve UX problems.",
     ],
     tools: ["Vue.js", "Nuxt.js", "React.js", "REST APIs", "Jira"],
+    image: "img/experience/web-applications.svg",
+    imageAlt: "Illustration of a modern web application and admin dashboard",
     link: "",
-    accent: "#7c4dff",
   },
   {
     year: "2017 - 2020",
@@ -50,8 +52,9 @@ const experienceContent = [
       "Partnered with senior engineers on code reviews and commit approvals, supporting knowledge transfer within the team.",
     ],
     tools: ["React", "Django", "MySQL", "SQL", "NoSQL"],
+    image: "img/experience/backend-services.svg",
+    imageAlt: "Illustration of backend services connecting an API, application, and database",
     link: "",
-    accent: "#7c4dff",
   },
 ];
 
@@ -61,83 +64,81 @@ const Experience = () => {
 
   return (
     <div className="experience-modern">
-      <div className="experience-timeline" aria-label="Experience timeline">
-        <div className="experience-timeline-line" />
-
-        {experienceContent.map((item, index) => (
-          <button
-            key={item.company}
-            type="button"
-            className={`experience-node ${index === activeIndex ? "active" : ""}`}
-            onClick={() => setActiveIndex(index)}
-            aria-label={`View ${item.position} at ${item.company}`}
-            style={{ "--node-accent": item.accent }}
-          >
-            <span className="experience-node-pulse" />
-          </button>
-        ))}
-      </div>
-
-      <div className="experience-labels">
+      <div className="experience-labels" aria-label="Select an experience">
         {experienceContent.map((item, index) => (
           <button
             key={`${item.company}-label`}
             type="button"
             className={`experience-label ${index === activeIndex ? "active" : ""}`}
             onClick={() => setActiveIndex(index)}
+            aria-pressed={index === activeIndex}
+            aria-controls="experience-detail"
           >
-            <span className="experience-label-year">{item.year}</span>
+            <span className="experience-label-top">
+              <span className="experience-label-year">{item.year}</span>
+              <span className="experience-label-dot" aria-hidden="true" />
+            </span>
             <span className="experience-label-company">{item.company}</span>
             <span className="experience-label-role">{item.position}</span>
           </button>
         ))}
       </div>
 
-      <div className="experience-detail">
+      <article className="experience-detail" id="experience-detail">
         <div className="experience-intro">
+          <div className="experience-date">{activeItem.period}</div>
           <h3>{activeItem.position}</h3>
           <p className="experience-company-line">
-            {activeItem.company} <span>{activeItem.location}</span>
+            <strong>{activeItem.company}</strong>
+            <span>{activeItem.location}</span>
           </p>
-          <div className="experience-date">{activeItem.period}</div>
 
           <p className="experience-summary">{activeItem.summary}</p>
 
-          {activeItem.paragraphs.map((paragraph, index) => (
-            <p className="experience-text" key={`${activeItem.company}-paragraph-${index}`}>
-              {paragraph}
-            </p>
-          ))}
+          <h4 className="experience-section-title">Highlights</h4>
+          <ul className="experience-highlights">
+            {activeItem.paragraphs.map((paragraph) => (
+              <li key={paragraph}>{paragraph}</li>
+            ))}
+          </ul>
 
-          <div className="experience-cta-group">
-            {activeItem.link ? (
-              <a
-                href={activeItem.link}
-                target="_blank"
-                rel="noreferrer"
-                className="experience-cta"
-              >
-                View {activeItem.company} <span>↗</span>
-              </a>
-            ) : null}
-          </div>
-
-          {/* <div className="experience-tags">
+          <div className="experience-tags" aria-label="Technologies used">
             {activeItem.tools.map((tool) => (
               <span className="experience-tag" key={`${activeItem.company}-${tool}`}>
                 {tool}
               </span>
             ))}
-          </div> */}
+          </div>
+          {activeItem.link ? (
+            <a
+              href={activeItem.link}
+              target="_blank"
+              rel="noreferrer"
+              className="experience-cta"
+            >
+              View {activeItem.company} <span>↗</span>
+            </a>
+          ) : null}
         </div>
 
-        <div className="experience-visual" aria-hidden="true">
-          <div className="experience-visual-card">
-            <span>{activeItem.company}</span>
-            <strong>{activeItem.position}</strong>
+        <div className="experience-visual">
+          <div className="experience-visual-frame">
+            <div className="experience-visual-header">
+              <span>Experience snapshot</span>
+              <span aria-hidden="true">✦</span>
+            </div>
+            <img
+              src={`${process.env.PUBLIC_URL}/${activeItem.image}`}
+              alt={activeItem.imageAlt}
+              className="experience-visual-image"
+            />
+            <div className="experience-visual-caption">
+              <span>{activeItem.company}</span>
+              <span>{activeItem.year}</span>
+            </div>
           </div>
         </div>
-      </div>
+      </article>
     </div>
   );
 };

@@ -5,9 +5,9 @@ const skillGroups = [
     category: "AI & LLM",
     skills: [
       { name: "Claude", icon: "anthropic", fallback: "C" },
-      { name: "ChatGPT", icon: "openai", fallback: "GPT" },
-      { name: "LLM Integration", icon: "openai", fallback: "LLM" },
-      { name: "Prompt Engineering", icon: "openai", fallback: "PE" },
+      { name: "ChatGPT", icon: "openai", image: "img/chatgpt.png", fallback: "GPT" },
+      { name: "LLM Integration", icon: "llm", image: "img/llm-integration.png", fallback: "LLM" },
+      { name: "Prompt Engineering", icon: "prompt", image: "img/prompt-engineering.png", fallback: "PE" },
     ],
   },
   {
@@ -43,7 +43,7 @@ const skillGroups = [
   {
     category: "Cloud & DevOps",
     skills: [
-      { name: "AWS", icon: "amazonwebservices", fallback: "AWS" },
+      { name: "AWS", icon: "amazonwebservices", image: "img/aws.png", fallback: "AWS" },
       { name: "Kubernetes", icon: "kubernetes", fallback: "K8s" },
       { name: "Git", icon: "git", fallback: "G" },
       { name: "CI/CD", icon: "githubactions", fallback: "CI" },
@@ -82,7 +82,9 @@ const Skills = () => {
                   <span className="skill-symbol">
                     <img
                       className="skill-logo"
-                      src={`https://cdn.simpleicons.org/${skill.icon}/E8EDF5`}
+                      src={skill.image
+                        ? `${process.env.PUBLIC_URL}/${skill.image}`
+                        : `https://cdn.simpleicons.org/${skill.icon}/E8EDF5`}
                       alt=""
                       loading="lazy"
                       onLoad={handleIconLoad}
