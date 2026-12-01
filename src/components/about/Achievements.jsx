@@ -1,8 +1,8 @@
 import React from "react";
 
 const achievementsContent = [
-  { title: "8+", subTitle1: "years of", subTitle2: "experience" },
-  { title: "5+", subTitle1: "AI-powered", subTitle2: "applications" },
+  { title: "8", subTitle1: "years of", subTitle2: "experience" },
+  { title: "5", subTitle1: "AI-powered", subTitle2: "applications" },
 ];
 
 const Achievements = () => {
