@@ -1,0 +1,25 @@
+// Style Scss
+@use "main/modal";
+@use "main/404" as error404;
+@use "main/preview";
+@use "main/circle";
+@use "main/styleswitcher";
+@use "main/slick";
+@use "main/style";
+
+// skin
+@use "main/skins/yellow";
+@use "main/skins/blue";
+@use "main/skins/blueviolet";
+@use "main/skins/goldenrod";
+@use "main/skins/green";
+@use "main/skins/magenta";
+@use "main/skins/orange";
+@use "main/skins/purple";
+@use "main/skins/red";
+@use "main/skins/yellowgreen";
+
+/*----FontAwesome-------*/
+@import url("../fonts/font-awesome/css/font-awesome.min.css");
+@import "~direction-reveal/src/styles/direction-reveal.css";
+@import "bootstrap/dist/css/bootstrap.css";
