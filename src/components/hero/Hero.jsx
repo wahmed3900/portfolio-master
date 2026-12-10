@@ -8,7 +8,9 @@ const heroContent = {
   heroMobileImage: "img-mobile",
   heroTitleName: "Waqas Ahmed",
   heroDesignations: ["Senior Backend Developer", "AI Web Developer"],
-  heroDescriptions: `Senior Full-Stack and AI Application Developer with 8+ years of experience building web applications with Python, JavaScript, and TypeScript. I specialize in backend APIs, FastAPI, Django, databases, and AI-powered automation, with experience delivering 5+ intelligent applications.`,
+  heroDescriptions: `Backend Developer with 8+ years building web services in Python and Node.js. Most recently designed, built and run an AI phone
+                      receptionist on the Twilio Voice and SMS APIs that texts back missed calls and books jobs automatically. Strong in REST APIs
+                      , PostgreSQL, MySQL and MongoDB, and in putting LLMs into production workflows.`,
   heroBtn: "more about me",
 };
 
